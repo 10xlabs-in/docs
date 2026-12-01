@@ -1,0 +1,46 @@
+site_name: 10xLabs Docs
+site_url: https://docs.10xlabs.in/
+site_description: User guides for WasteOps
+copyright: Copyright &copy; 10xLabs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - content.tabs.link
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - WasteOps:
+      - Welcome: wasteops/index.md
+      - Getting started: wasteops/getting-started.md
+      - Finding your way around: wasteops/navigation.md
+      - "Your day: Station Supervisor": wasteops/station-supervisor.md
+      - "Your day: Operations Manager": wasteops/operations-manager.md
+      - Reports, alerts and the assistant: wasteops/reports-alerts-assistant.md
+      - Good to know: wasteops/good-to-know.md
+      - Troubleshooting and FAQ: wasteops/faq.md
