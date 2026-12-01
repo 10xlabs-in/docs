@@ -1,0 +1,493 @@
+/* WasteOps design system (claude.ai design system "WasteOps", from 10xlabs-in/wasteops src/app/globals.css).
+   Navy on white; lime (accent) is only ever a fill with navy text on it, never text. Light only.
+   Status tones colour the callouts; the brand colours never do. */
+
+:root {
+  --wo-background: #f9fafb;
+  --wo-surface: #ffffff;
+  --wo-surface-2: #f3f4f6;
+  --wo-foreground: #111827;
+  --wo-muted: #6b7280;
+  --wo-border: #e5e7eb;
+  --wo-accent: #c9ff4d;
+  --wo-accent-hover: #bdf53a;
+  --wo-sidebar-fg: #4b5563;
+
+  --wo-green-bg: #ecfdf5;  --wo-green-fg: #047857;  --wo-green-border: #a7f3d0;  --wo-green-text: #064e3b;
+  --wo-amber-bg: #fffbeb;  --wo-amber-fg: #92400e;  --wo-amber-border: #fde68a;  --wo-amber-text: #78350f;
+  --wo-red-bg: #fef2f2;    --wo-red-fg: #b91c1c;    --wo-red-border: #fecaca;    --wo-red-text: #7f1d1d;
+  --wo-blue-bg: #eff6ff;   --wo-blue-fg: #1d4ed8;   --wo-blue-border: #bfdbfe;   --wo-blue-text: #1e3a8a;
+
+  --wo-radius-md: 6px;
+  --wo-radius-lg: 8px;
+  --wo-shadow-sm: 0 1px 3px 0 #0000001a, 0 1px 2px -1px #0000001a;
+  --wo-shadow-lg: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+
+  --wo-font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans",
+    "Noto Sans Devanagari", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Kannada", "Noto Sans Malayalam",
+    "Noto Sans Bengali", "Noto Sans Gujarati", "Noto Sans Gurmukhi", "Noto Sans Oriya", "Nirmala UI", sans-serif;
+  --wo-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Material's palette, mapped to the tokens. */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--wo-foreground);
+  --md-primary-fg-color--light: var(--wo-sidebar-fg);
+  --md-primary-fg-color--dark: var(--wo-foreground);
+  --md-primary-bg-color: var(--wo-foreground);
+  --md-primary-bg-color--light: var(--wo-muted);
+  --md-accent-fg-color: var(--wo-foreground);
+  --md-accent-fg-color--transparent: #1118270f;
+  --md-default-bg-color: var(--wo-surface);
+  --md-default-fg-color: var(--wo-foreground);
+  --md-default-fg-color--light: var(--wo-muted);
+  --md-default-fg-color--lighter: #9ca3af;
+  --md-default-fg-color--lightest: var(--wo-border);
+  --md-typeset-color: var(--wo-foreground);
+  --md-typeset-a-color: var(--wo-foreground);
+  --md-code-bg-color: var(--wo-surface-2);
+  --md-code-fg-color: var(--wo-foreground);
+  --md-footer-bg-color: var(--wo-surface);
+  --md-footer-bg-color--dark: var(--wo-background);
+  --md-footer-fg-color: var(--wo-foreground);
+  --md-footer-fg-color--light: var(--wo-muted);
+  --md-footer-fg-color--lighter: var(--wo-muted);
+  --md-text-font-family: var(--wo-font-sans);
+  --md-code-font-family: var(--wo-font-mono);
+}
+
+body,
+input {
+  font-family: var(--wo-font-sans);
+  font-feature-settings: normal;
+}
+
+code,
+kbd,
+pre {
+  font-family: var(--wo-font-mono);
+}
+
+body {
+  background: var(--wo-background);
+}
+
+/* ── Top bar: white surface, hairline, navy text (the app's top bar) ──────────────────────────────────── */
+.md-header {
+  background: var(--wo-surface);
+  color: var(--wo-foreground);
+  border-bottom: 1px solid var(--wo-border);
+  box-shadow: none;
+}
+
+.md-header--shadow {
+  box-shadow: none;
+}
+
+.md-header__title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.md-header__button.md-logo img {
+  height: 1.6rem;
+  width: 1.6rem;
+}
+
+.md-search__form {
+  background: var(--wo-surface-2);
+  border: 1px solid var(--wo-border);
+  border-radius: var(--wo-radius-md);
+}
+
+.md-search__form:hover {
+  background: var(--wo-surface);
+}
+
+.md-search__input {
+  color: var(--wo-foreground);
+}
+
+.md-search__input::placeholder,
+.md-search__icon {
+  color: var(--wo-muted);
+}
+
+[data-md-toggle="search"]:checked ~ .md-header .md-search__form {
+  background: var(--wo-surface);
+  border-color: var(--wo-foreground);
+  box-shadow: 0 0 0 3px #11182733;
+}
+
+.md-search__output {
+  border-radius: 0 0 var(--wo-radius-lg) var(--wo-radius-lg);
+  box-shadow: var(--wo-shadow-lg);
+}
+
+/* ── Main column: white page on the grey ground, like a card ─────────────────────────────────────────── */
+.md-main {
+  background: var(--wo-background);
+}
+
+.md-content {
+  background: var(--wo-surface);
+  border: 1px solid var(--wo-border);
+  border-radius: var(--wo-radius-lg);
+  box-shadow: var(--wo-shadow-sm);
+  margin: 1.2rem 0 1.6rem;
+}
+
+@media screen and (max-width: 76.1875em) {
+  .md-content {
+    margin: 0.8rem;
+  }
+}
+
+/* ── Sidebar: section captions in small caps, current item as a lime fill ────────────────────────────── */
+.md-nav {
+  font-size: 0.7rem;
+}
+
+.md-nav__title {
+  color: var(--wo-muted);
+}
+
+.md-nav--primary > .md-nav__list > .md-nav__item--section > .md-nav__link,
+.md-nav--primary .md-nav__item--section > .md-nav__link {
+  color: var(--wo-muted);
+  font-size: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.md-nav--primary .md-nav__link {
+  color: var(--wo-sidebar-fg);
+  border-radius: var(--wo-radius-md);
+  padding: 0.3rem 0.5rem;
+  margin-top: 0.1rem;
+}
+
+.md-nav--primary .md-nav__link:hover,
+.md-nav--primary .md-nav__link:focus {
+  color: var(--wo-foreground);
+  background: var(--wo-surface-2);
+}
+
+.md-nav--primary .md-nav__link--active,
+.md-nav--primary .md-nav__link--active:hover {
+  color: var(--wo-foreground);
+  background: var(--wo-accent);
+  font-weight: 500;
+}
+
+.md-nav--secondary .md-nav__link {
+  color: var(--wo-sidebar-fg);
+}
+
+.md-nav--secondary .md-nav__link--active,
+.md-nav--secondary .md-nav__link:hover {
+  color: var(--wo-foreground);
+  font-weight: 500;
+}
+
+/* Drawer on phones: white, navy title (not Material's coloured band). */
+@media screen and (max-width: 76.1875em) {
+  .md-nav--primary .md-nav__title {
+    background: var(--wo-surface);
+    color: var(--wo-foreground);
+  }
+
+  .md-nav--primary .md-nav__title[for="__drawer"] {
+    background: var(--wo-surface);
+    border-bottom: 1px solid var(--wo-border);
+  }
+}
+
+/* ── Type: the app's tight scale, sentence-case headings ──────────────────────────────────────────────── */
+.md-typeset {
+  font-size: 0.75rem;
+  line-height: 1.65;
+}
+
+.md-typeset h1 {
+  color: var(--wo-foreground);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin-top: 2rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--wo-border);
+}
+
+.md-typeset h3 {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.md-typeset h1 + p,
+.md-typeset h1 + .admonition {
+  color: var(--wo-sidebar-fg);
+}
+
+/* Links: navy, so they are told apart from text by the underline, never by colour. */
+.md-typeset a {
+  color: var(--wo-foreground);
+  text-decoration: underline;
+  text-decoration-color: #9ca3af;
+  text-underline-offset: 0.2em;
+}
+
+.md-typeset a:hover,
+.md-typeset a:focus {
+  color: var(--wo-foreground);
+  text-decoration-color: var(--wo-foreground);
+}
+
+.md-typeset .headerlink {
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--wo-foreground);
+  outline-offset: 2px;
+}
+
+/* Numbered steps: a navy counter, the app's way of showing an ordered task. */
+.md-typeset ol {
+  list-style: none;
+  counter-reset: wo-step;
+  margin-left: 0;
+}
+
+.md-typeset ol > li {
+  counter-increment: wo-step;
+  position: relative;
+  margin-left: 2rem;
+}
+
+.md-typeset ol > li::before {
+  content: counter(wo-step);
+  position: absolute;
+  left: -2rem;
+  top: 0.05rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 9999px;
+  background: var(--wo-surface-2);
+  border: 1px solid var(--wo-border);
+  color: var(--wo-foreground);
+  font-size: 0.6rem;
+  font-weight: 600;
+  line-height: 1.1rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Definition lists (key pages, good to know). */
+.md-typeset dt {
+  font-weight: 600;
+}
+
+.md-typeset dd {
+  color: var(--wo-sidebar-fg);
+}
+
+/* ── Tables: the app's Table component ────────────────────────────────────────────────────────────────── */
+.md-typeset__table {
+  width: 100%;
+}
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: 0.7rem;
+  border: 1px solid var(--wo-border);
+  border-radius: var(--wo-radius-lg);
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--wo-surface-2);
+  color: var(--wo-muted);
+  font-size: 0.6rem;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--wo-border);
+}
+
+.md-typeset table:not([class]) td {
+  padding: 0.5rem 0.75rem;
+  border-top: 1px solid var(--wo-border);
+  vertical-align: top;
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background: var(--wo-background);
+  box-shadow: none;
+}
+
+/* ── Callouts: the app's Notice, coloured by status tone ──────────────────────────────────────────────── */
+.md-typeset .admonition,
+.md-typeset details {
+  font-size: 0.7rem;
+  border: 1px solid var(--wo-blue-border);
+  border-radius: var(--wo-radius-md);
+  background: var(--wo-blue-bg);
+  color: var(--wo-blue-text);
+  box-shadow: none;
+}
+
+.md-typeset .admonition-title,
+.md-typeset summary {
+  background: transparent !important;
+  font-weight: 600;
+  padding-left: 2.2rem;
+}
+
+.md-typeset .admonition-title::before,
+.md-typeset summary::before {
+  background-color: var(--wo-blue-fg) !important;
+}
+
+.md-typeset .admonition.tip {
+  border-color: var(--wo-green-border);
+  background: var(--wo-green-bg);
+  color: var(--wo-green-text);
+}
+
+.md-typeset .tip > .admonition-title::before {
+  background-color: var(--wo-green-fg) !important;
+}
+
+.md-typeset .admonition.warning {
+  border-color: var(--wo-amber-border);
+  background: var(--wo-amber-bg);
+  color: var(--wo-amber-text);
+}
+
+.md-typeset .warning > .admonition-title::before {
+  background-color: var(--wo-amber-fg) !important;
+}
+
+.md-typeset .admonition.danger {
+  border-color: var(--wo-red-border);
+  background: var(--wo-red-bg);
+  color: var(--wo-red-text);
+}
+
+.md-typeset .danger > .admonition-title::before {
+  background-color: var(--wo-red-fg) !important;
+}
+
+.md-typeset .admonition a {
+  color: inherit;
+}
+
+/* ── Buttons: primary is the lime fill with navy text; secondary is white with a hairline ─────────────── */
+.md-typeset .md-button {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--wo-foreground);
+  background: var(--wo-surface);
+  border: 1px solid var(--wo-border);
+  border-radius: var(--wo-radius-md);
+  box-shadow: var(--wo-shadow-sm);
+  padding: 0.45rem 0.9rem;
+  text-decoration: none;
+}
+
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus {
+  color: var(--wo-foreground);
+  background: var(--wo-surface-2);
+  border-color: var(--wo-border);
+}
+
+.md-typeset .md-button--primary {
+  background: var(--wo-accent);
+  border-color: var(--wo-accent);
+}
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus {
+  background: var(--wo-accent-hover);
+  border-color: var(--wo-accent-hover);
+}
+
+/* Inline code: registration numbers and codes in mono on a grey pill. */
+.md-typeset code {
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+/* ── Footer: white, hairline, muted ───────────────────────────────────────────────────────────────────── */
+.md-footer {
+  background: var(--wo-surface);
+  color: var(--wo-foreground);
+  border-top: 1px solid var(--wo-border);
+}
+
+.md-footer-meta {
+  background: var(--wo-background);
+  border-top: 1px solid var(--wo-border);
+}
+
+.md-footer__link {
+  color: var(--wo-foreground);
+}
+
+.md-footer__direction {
+  color: var(--wo-muted);
+}
+
+.md-top {
+  background: var(--wo-surface);
+  color: var(--wo-foreground);
+  border: 1px solid var(--wo-border);
+  box-shadow: var(--wo-shadow-sm);
+}
+
+.md-top:hover {
+  background: var(--wo-accent);
+  border-color: var(--wo-accent);
+  color: var(--wo-foreground);
+}
+
+/* Home page: the lockup above the title. */
+.wo-lockup {
+  display: block;
+  height: 2.6rem;
+  width: auto;
+  margin: 0 0 1.4rem;
+}
+
+/* Sidebar titles sit on the grey ground, not a white band. */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar .md-nav__title {
+    background: var(--wo-background);
+    box-shadow: 0 0 0.4rem 0.4rem var(--wo-background);
+  }
+
+  .md-nav--primary > .md-nav__title {
+    display: none;
+  }
+}
+
+.md-nav--secondary .md-nav__title {
+  color: var(--wo-muted);
+  font-size: 0.5rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}

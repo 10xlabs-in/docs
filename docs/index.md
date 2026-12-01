@@ -1,3 +1,5 @@
+![10xlabs](assets/10xlabs-lockup.svg){ .wo-lockup }
+
 # 10xLabs Docs
 
 User guides for 10xLabs products.

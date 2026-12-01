@@ -12,18 +12,15 @@ theme:
     - search.suggest
     - content.tabs.link
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: teal
-      toggle:
-        icon: material/weather-night
-        name: Dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: teal
-      toggle:
-        icon: material/weather-sunny
-        name: Light mode
+    scheme: default
+    primary: custom
+    accent: custom
+  font: false
+  logo: assets/10xlabs-mark.svg
+  favicon: assets/10xlabs-mark.svg
+
+extra_css:
+  - stylesheets/wasteops.css
 
 markdown_extensions:
   - admonition
