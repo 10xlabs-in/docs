@@ -491,3 +491,21 @@ body {
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
+
+/* Screenshots of the app: a hairline frame like a card, never wider than the column. */
+.md-typeset img.wo-shot {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.8rem 0 1.2rem;
+  border: 1px solid var(--wo-border);
+  border-radius: var(--wo-radius-lg);
+  box-shadow: var(--wo-shadow-sm);
+  background: var(--wo-surface);
+}
+
+.md-typeset a:has(> img.wo-shot) {
+  display: block;
+  text-decoration: none;
+  cursor: zoom-in;
+}

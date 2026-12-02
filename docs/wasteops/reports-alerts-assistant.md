@@ -9,6 +9,8 @@ dashboards and only show data for your project.
 2. Set the period and filters.
 3. Print it, or export it to CSV.
 
+[![Reports, Analytics: the list of reports, each with a one-line description](img/reports.png){ .wo-shot loading=lazy }](img/reports.png)
+
 ## Alerts
 
 WasteOps checks for problems every minute: low coverage, runs not generated, vehicles offline, documents expiring,
@@ -17,6 +19,8 @@ maintenance due and more. The bell in the top bar shows new alerts.
 1. Filter by severity (critical, warning, info), status or type.
 2. **Acknowledge** an alert to show you are dealing with it. It stays open.
 3. **Resolve** it when it is fixed. Some alerts, such as a vehicle offline, resolve themselves when the problem clears.
+
+[![Alerts: counts by severity, filters, and each alert with Acknowledge, Resolve and Comment](img/alerts.png){ .wo-shot loading=lazy }](img/alerts.png)
 
 ## The assistant
 

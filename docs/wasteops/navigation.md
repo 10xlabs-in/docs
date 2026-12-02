@@ -9,6 +9,8 @@ Every screen has the same layout, so things are always in the same place.
 | Tabs (above the page) | The pages within an area, such as Collection → Daily operations, Coverage, Trip sheets | |
 | Top bar | Search, Help (**?**), the assistant, the alert bell, your user menu and language | Search needs at least 2 characters: a vehicle code or registration, a door number, an employee, a route |
 
+[![The WasteOps screen: project menu top left, sidebar below it, top bar with search, Help, alerts and your name, and the Today page](img/app-layout.png){ .wo-shot loading=lazy }](img/app-layout.png)
+
 ## The pages you'll use most
 
 **Today**

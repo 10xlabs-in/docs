@@ -16,3 +16,7 @@ Then read [Reports, alerts and the assistant](reports-alerts-assistant.md), [Goo
 !!! tip "Help is built in"
     Every page in WasteOps has its own guide. Select **Help** in the top bar, or press **?**, to see what the page is
     for and how to use it.
+
+!!! info "About the screenshots"
+    The screenshots in this guide come from WasteOps' demo workspace, so the names, vehicles and figures are made up.
+    Your screens show your own project.
