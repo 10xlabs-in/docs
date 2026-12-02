@@ -8,7 +8,7 @@ runs; the supervisor gets them started.
 1. Open **Today**. Check that the supervisor has generated the day's runs, then look at *Runs not ready*, late starts
    and open alerts for your project.
 
-    [![Today during the shift: coverage so far, Needs you now, and the day's runs](img/manager-today.png){ .wo-shot loading=lazy }](img/manager-today.png)
+    [![Today on a phone during the shift: coverage so far, Needs you now, then the day's runs with Close as completed](img/manager-today.png){ .wo-shot loading=lazy style="max-width:360px" }](img/manager-today.png)
 
 ## During the shift
 
