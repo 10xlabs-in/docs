@@ -11,7 +11,7 @@ one page per role:
 | Operations Manager | [Getting started](getting-started.md) → [Finding your way around](navigation.md) → [Your day: Operations Manager](operations-manager.md) |
 
 Then read [Reports, alerts and the assistant](reports-alerts-assistant.md), [Good to know](good-to-know.md) and keep
-[Troubleshooting and FAQ](faq.md) handy.
+[Troubleshooting and FAQ](faq.md) handy. Trainers start with [For trainers](trainer-guide.md).
 
 !!! tip "Help is built in"
     Every page in WasteOps has its own guide. Select **Help** in the top bar, or press **?**, to see what the page is

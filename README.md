@@ -16,8 +16,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## Keep it public-safe
 
-This site is public. Keep out customer names, internal trainer notes, admin procedures (creating logins, resetting
-passwords) and anything about our infrastructure.
+This site is public. Keep out customer names, passwords and keys. Trainer notes and admin steps live on the
+*For trainers* page.
 
 ## Hosting
 

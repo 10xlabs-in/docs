@@ -26,6 +26,8 @@ markdown_extensions:
   - admonition
   - attr_list
   - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - tables
   - toc:
       permalink: true
@@ -41,3 +43,4 @@ nav:
       - Reports, alerts and the assistant: wasteops/reports-alerts-assistant.md
       - Good to know: wasteops/good-to-know.md
       - Troubleshooting and FAQ: wasteops/faq.md
+      - For trainers: wasteops/trainer-guide.md
