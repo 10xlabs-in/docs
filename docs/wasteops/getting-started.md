@@ -29,7 +29,7 @@ self-sign-up and no "forgot password" link: if you lose your password, ask your 
 | Role | Lands on | You can | You can't |
 | --- | --- | --- | --- |
 | Operations Manager | Today | Run the project's collection, close runs, sign and correct trip sheets, manage charging stations, oversee vehicles and drivers, run reports and CSV exports | Create routes or areas, approve leave |
-| Station Supervisor | Today | Mark crew attendance, give each driver a vehicle, generate, assign and start runs, keep driver and vehicle records, record charging and maintenance, sign trip sheets, run reports and CSV exports | Close runs, correct trip sheets |
+| Station Supervisor | Today | Check the crew in, give each driver a vehicle, generate, assign and start runs, keep driver and vehicle records, record charging and maintenance, sign trip sheets, run reports and CSV exports | Close runs, correct trip sheets |
 
 ## Your scope
 
