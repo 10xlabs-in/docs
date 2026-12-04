@@ -1,78 +1,55 @@
-# Your day: Station Supervisor
+# 4. Station Supervisor: your day
 
-You get the day's runs out on time: crew checked in, each driver in a vehicle, runs generated and started. You run your
-day from **Today**, in the order below.
+Your job is to get the day's runs out on time: crew checked in, each driver in a vehicle, runs created and started,
+and the day closed out.
 
 ## Before shift
 
-1. **Check each person in as they arrive.** Under *Drivers and crew* each person has a card: choose their
-   attendance, and for a driver at work the vehicle and its **start odometer** reading, then press **Check in** on that
-   card. Pairings can stay the same as the previous day or change every day.
+1. **Check each person in as they arrive.** Under *Drivers and crew*, each person has a card. Choose their
+   attendance; for a driver at work, also choose the vehicle and type its **start odometer** reading. Then press
+   **Check in** on that card.
 
-    [![Drivers and crew on Today, on a phone: a card per person with Attendance, Vehicle and Check in, and the Start shift bar at the bottom](img/supervisor-attendance.png){ .wo-shot loading=lazy style="max-width:360px" }](img/supervisor-attendance.png)
+    [![Drivers and crew on Today: a card per person with Attendance, Vehicle and Check in; the bar at the bottom shows 0 of 4 ready and Start shift](img/sup-check-in.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-check-in.png)
 
-2. **Press Generate from schedules** under *Runs for the day*. Runs are not created on their own: do this every day.
-   Pressing it twice is safe; it only adds what is missing.
+2. **Press Generate from schedules** under *Runs for the day*. Runs are never created on their own, so do this every
+   day. Pressing it twice is safe: it only adds what is missing.
 
-    [![Runs for the day on a phone, with the Generate from schedules and Schedule run buttons](img/supervisor-generate-runs.png){ .wo-shot loading=lazy style="max-width:360px" }](img/supervisor-generate-runs.png)
+    [![Runs for the day, with Generate from schedules and Schedule run](img/sup-generate.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-generate.png)
 
-3. **Fix every run under Runs not ready.** A run is not ready when it has no vehicle or driver, its vehicle is under
-   maintenance, or its driver is on leave, absent or has an expired licence. Change the driver's vehicle on their card,
-   or press **Reassign**.
+3. **Fix every run under Runs not ready.** A run is not ready when it has no driver or vehicle, its vehicle is under
+   maintenance, or its driver is absent, on leave or has an expired licence. Change the driver's vehicle on their
+   card, or press **Reassign** on the run.
 
-    [![To do before the shift on a phone, then Runs not ready: each run marked No driver, with a Reassign button](img/supervisor-runs-not-ready.png){ .wo-shot loading=lazy style="max-width:360px" }](img/supervisor-runs-not-ready.png)
+    [![To do before the shift, then Runs not ready: each run marked No driver, with a Reassign button](img/sup-runs-not-ready.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-runs-not-ready.png)
 
-4. **Press Start shift** in the bar at the bottom once every card is ready. It shows how many are ready and what is
-   still waiting (attendance, vehicles, readings). It starts every run whose vehicle has its driver and start reading,
-   and locks the start readings.
+4. **Press Start shift** in the bar at the bottom once every card is ready. The bar shows what is still waiting
+   (attendance, vehicles, readings). Start shift starts every run whose vehicle has its driver and start reading.
 
 !!! warning "Runs not generated"
-    If you haven't generated the runs shortly before the shift (60 minutes by default), WasteOps raises a *Runs not
-    generated* alert. It turns critical once the shift has started. Generating the runs clears it.
+    If the runs aren't created shortly before the shift, WasteOps raises a *Runs not generated* alert, and it turns
+    critical once the shift starts.
 
 ## In shift
 
-1. **Start any run that didn't start with Start shift**, for example for a driver who arrived later, as its vehicle
-   leaves.
-2. **If a vehicle or driver drops out, Reassign the run.** A run's driver is the driver paired with its vehicle, so to
-   give a vehicle another driver, change the pairing first.
-3. **Watch for problems:** open alerts, vehicles whose GPS is offline or stale, and vehicles that need charging.
+1. **Start any run that Start shift didn't**, for example a driver who arrived late, as the vehicle leaves.
+2. **If a vehicle or driver drops out, press Reassign** on the run.
+3. **Watch Needs you now:** runs needing attention, open alerts, vehicles whose GPS isn't reporting, and chargers.
 
-[![In shift on Today, on a phone: coverage so far, Needs you now, then a card for each run with its progress](img/supervisor-in-shift.png){ .wo-shot loading=lazy style="max-width:360px" }](img/supervisor-in-shift.png)
+[![In shift on Today: coverage so far, Needs you now, and a card for each run with its progress](img/sup-in-shift.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-in-shift.png)
 
 ## Close day
 
-Close day has one card per driver and vehicle. On each card, once the vehicle's runs are closed:
+Close day has one card per driver and vehicle. Once the vehicle's runs are closed:
 
-1. **Enter the closing odometer reading.**
+1. **Type the closing odometer reading.**
 2. **Check the trip sheet's figures** and tick *I checked these figures; sign as supervisor*. **View sheet** opens the
    full trip sheet.
 3. **Press Close out.** It saves the reading, signs the trip sheet and checks the driver out, in that order.
 
-When no readings, trip sheets or check-outs are left, press **Close shift** at the bottom to check yourself out.
+When no readings, trip sheets or check-outs are left, press **Close shift** at the bottom to check yourself out. Runs
+still open at the end of the day are closed by the operations manager.
 
-[![Close day on Today, on a phone: the run still open, then a card per driver with the trip sheet's figures, the sign as supervisor tick and Close out](img/supervisor-close-day.png){ .wo-shot loading=lazy style="max-width:360px" }](img/supervisor-close-day.png)
+[![Close day on Today: the run still open, then a card per driver with the trip sheet figures, the sign-as-supervisor tick and Close out](img/sup-close-day.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-close-day.png)
 
-The full list of the day's trip sheets, with their checks and signatures, is under **Reports → Trip sheets**:
-
-[![Reports, Trip sheets: the day's totals and one row per vehicle with its signatures and Check column](img/trip-sheets-list.png){ .wo-shot loading=lazy }](img/trip-sheets-list.png)
-
-Runs still open at the end of the day are closed by the operations manager.
-
-## Also part of your job
-
-- Add and update driver records under **HR → Drivers**: licence number and expiry, supervisor, shift.
-- Record charging sessions for electric vehicles.
-- Register vehicles, and open a maintenance work order when a vehicle breaks down. A vehicle under maintenance can't
-  be scheduled.
-
-## A run won't start?
-
-| Cause | Fix |
-| --- | --- |
-| No run on the list | Press **Generate from schedules** |
-| The route isn't scheduled today | Use **Schedule run** |
-| The vehicle is under maintenance | Give the driver another vehicle on their card, or **Reassign** |
-| Start shift is greyed out | Every card needs attendance, and each driver a vehicle and start reading. The bar says what is still waiting |
-| The driver is on leave, absent or has an expired licence | Pair another driver with the vehicle, or **Reassign** |
-| The run was cancelled, completed or closed | Ask the operations manager to reopen or reschedule it |
+**Also part of your job:** keep driver records up to date (**HR → Drivers**: licence and its expiry), record charging
+sessions, and open a maintenance work order when a vehicle breaks down.

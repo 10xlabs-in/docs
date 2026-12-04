@@ -36,11 +36,12 @@ nav:
   - Home: index.md
   - WasteOps:
       - Welcome: wasteops/index.md
-      - Getting started: wasteops/getting-started.md
-      - Finding your way around: wasteops/navigation.md
-      - "Your day: Station Supervisor": wasteops/station-supervisor.md
-      - "Your day: Operations Manager": wasteops/operations-manager.md
-      - Reports, alerts and the assistant: wasteops/reports-alerts-assistant.md
-      - Good to know: wasteops/good-to-know.md
-      - Troubleshooting and FAQ: wasteops/faq.md
+      - 1. Sign in: wasteops/sign-in.md
+      - 2. Find your way around: wasteops/navigation.md
+      - 3. Today: wasteops/today.md
+      - "4. Station Supervisor: your day": wasteops/station-supervisor.md
+      - "5. Operations Manager: your day": wasteops/operations-manager.md
+      - 6. Alerts, the assistant and reports: wasteops/alerts-assistant.md
+      - 7. Rules to remember: wasteops/rules.md
+      - 8. If something goes wrong: wasteops/troubleshooting.md
       - For trainers: wasteops/trainer-guide.md

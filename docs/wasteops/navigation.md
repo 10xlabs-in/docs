@@ -1,36 +1,25 @@
-# Finding your way around
+# 2. Find your way around
 
-Every screen has the same layout, so things are always in the same place.
+Every page has the same top bar. On a phone the menu folds away behind the ☰ button; on a computer it stays on the
+left.
 
-| Where | What it holds | Tip |
-| --- | --- | --- |
-| Corner menu (top left) | Your project, and others if you have more than one, with open-alert counts | Switching project keeps you on the same page |
-| Sidebar (left) | The areas you can open: Overview, Alerts, Live tracking, Collection, HR, Fleet, Charging stations, Reports | You only see what your role allows |
-| Tabs (above the page) | The pages within an area, such as Collection → Daily operations, Coverage, Trip sheets | |
-| Top bar | Search, Help (**?**), the assistant, the alert bell, your user menu and language | Search needs at least 2 characters: a vehicle code or registration, a door number, an employee, a route |
+| Where | What it does |
+| --- | --- |
+| ☰ (top left) | Opens the menu: your project at the top, then the pages you may use. The red numbers are open alerts. |
+| Sparkle (Assistant) | Ask a question in plain words ([page 6](alerts-assistant.md#the-assistant)). |
+| **?** Help | Explains the page you are on: what it is for and how to use it. |
+| Bell (Alerts) | New alerts for your project. |
+| Your initials | Your language, the full user guide, and Sign out. |
 
-[![The WasteOps screen: project menu top left, sidebar below it, top bar with search, Help, alerts and your name, and the Today page](img/app-layout.png){ .wo-shot loading=lazy }](img/app-layout.png)
+[![The menu open on a phone: the project at the top, then Overview, Today, Alerts, Live tracking, Collection, Fleet, Charging stations and Reports](img/menu.png){ .wo-shot loading=lazy style="max-width:300px" }](img/menu.png)
 
-## The pages you'll use most
+**Choose your language** under your initials. WasteOps offers English and ten Indian languages, and remembers your
+choice on every device. Today is fully translated; other pages follow.
 
-**Today**
-:   The day's work on one page, in three phases: *Before shift*, *In shift* and *Close day*. It opens on the phase
-    that fits the time of day and shows how many items are left in each.
+[![The menu under your initials: your name and role, the language button, User guide and Sign out](img/user-menu.png){ .wo-shot loading=lazy style="max-width:340px" }](img/user-menu.png)
 
-**Overview**
-:   The key figures for your project: vehicles, household coverage, attendance and the exceptions that need
-    attention. Click any card or chart to open the page behind it.
+**Stuck on a page? Press ? (Help).** It always matches the page you are on, and links to the full user guide.
 
-**Live tracking**
-:   Every vehicle on a map, updated live, with its status: moving, stopped, stale (no recent GPS) or offline. Click a
-    vehicle for its details and today's routes.
+[![Help for the Today page: what the page is for and how to use it, step by step](img/help.png){ .wo-shot loading=lazy style="max-width:300px" }](img/help.png)
 
-**Alerts**
-:   Problems WasteOps finds automatically, checked every minute: critical, warning or info.
-
-**Help → User guide**
-:   A guide to every page you can open.
-
-!!! tip
-    Links are safe to bookmark or send to a colleague. Each one opens the right project, in the reader's own language
-    and within what they are allowed to see.
+You only see the pages and the data your role and project allow. Anything else shows *Not found*.
