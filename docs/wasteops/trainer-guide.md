@@ -17,7 +17,7 @@ Rules worth repeating in every session:
 
 - A household counts as served only when *Collected* is recorded. GPS never counts as collection.
 - Runs are not created on their own. Someone presses **Generate from schedules** every day.
-- Only the operations manager closes runs. The supervisor signs trip sheets but can't correct them.
+- The supervisor closes runs and signs trip sheets. Only the operations manager reopens or cancels a run and corrects a trip sheet.
 
 ## Creating the two logins
 
@@ -31,8 +31,8 @@ Rules worth repeating in every session:
 
 | User | Designation → role | Can | Can't |
 | --- | --- | --- | --- |
-| Operations manager | Operational Manager → Operations Management | Run the project's collection, close runs, sign and correct trip sheets, charging stations, vehicles and drivers, reports and CSV exports | Create routes or areas, approve leave, see History |
-| Station supervisor | Supervisor → Station Operations | Check the crew in, pair drivers and vehicles, generate and start runs, close out drivers, sign trip sheets, driver and vehicle records, charging, maintenance, reports and CSV exports | Close runs, correct trip sheets, see History |
+| Operations manager | Operational Manager → Operations Management | Run the project's collection, reopen or cancel runs, sign and correct trip sheets, charging stations, vehicles and drivers, reports and CSV exports | Create routes or areas, approve leave, see History |
+| Station supervisor | Supervisor → Station Operations | Assign drivers and vehicles, check drivers in, generate, start and close runs, sign trip sheets and close out, driver and vehicle records, charging, maintenance, reports and CSV exports | Reopen or cancel runs, correct trip sheets, see History |
 
 ## Checklist
 

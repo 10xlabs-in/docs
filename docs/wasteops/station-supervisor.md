@@ -1,55 +1,65 @@
 # 4. Station Supervisor: your day
 
-Your job is to get the day's runs out on time: crew checked in, each driver in a vehicle, runs created and started,
-and the day closed out.
+Your job is to get every run out on time and closed out at the end of the day. Work through each run's card in this
+order.
 
-## Before shift
+## Before shift, as your drivers arrive
 
-1. **Check each person in as they arrive.** Under *Drivers and crew*, each person has a card. Choose their
-   attendance; for a driver at work, also choose the vehicle and type its **start odometer** reading. Then press
-   **Check in** on that card.
+1. **Find your runs.** Open **Today**. Type a name in **Search drivers**, or tap **Needs you** to see what waits on
+   you. No runs yet? Tap **Generate from schedules**.
 
-    [![Drivers and crew on Today: a card per person with Attendance, Vehicle and Check in; the bar at the bottom shows 0 of 4 ready and Start shift](img/sup-check-in.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-check-in.png)
+    [![Search drivers with a name typed, and the chips All, Needs you, Running and Done](img/s1-find.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s1-find.jpg)
 
-2. **Press Generate from schedules** under *Runs for the day*. Runs are never created on their own, so do this every
-   day. Pressing it twice is safe: it only adds what is missing.
+2. **Assign a driver and vehicle.** On a card marked *To assign*, pick the **Driver** and the **Vehicle**, then tap
+   **Assign**. Greyed names can't go out today.
 
-    [![Runs for the day, with Generate from schedules and Schedule run](img/sup-generate.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-generate.png)
+    [![The driver list open on a card to assign; greyed drivers can't go out today](img/s2-assign.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s2-assign.jpg)
 
-3. **Fix every run under Runs not ready.** A run is not ready when it has no driver or vehicle, its vehicle is under
-   maintenance, or its driver is absent, on leave or has an expired licence. Change the driver's vehicle on their
-   card, or press **Reassign** on the run.
+3. **Check in the driver.** On a card marked *To check in*, type the **Start odometer** off the meter, then tap
+   **Check in driver**. Driver not here? Tap **mark absent**.
 
-    [![To do before the shift, then Runs not ready: each run marked No driver, with a Reassign button](img/sup-runs-not-ready.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-runs-not-ready.png)
+    [![Start odometer typed in, and the Check in driver button](img/s3-checkin.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s3-checkin.jpg)
 
-4. **Press Start shift** in the bar at the bottom once every card is ready. The bar shows what is still waiting
-   (attendance, vehicles, readings). Start shift starts every run whose vehicle has its driver and start reading.
+## In shift, while the run is out
 
-!!! warning "Runs not generated"
-    If the runs aren't created shortly before the shift, WasteOps raises a *Runs not generated* alert, and it turns
-    critical once the shift starts.
+1. **Start the run.** When the vehicle leaves, tap **Start run** on a card marked *Ready to start*. The start reading
+   is then locked.
 
-## In shift
+    [![A card ready to start, with the Start run button](img/s4-start.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s4-start.jpg)
 
-1. **Start any run that Start shift didn't**, for example a driver who arrived late, as the vehicle leaves.
-2. **If a vehicle or driver drops out, press Reassign** on the run.
-3. **Watch Needs you now:** runs needing attention, open alerts, vehicles whose GPS isn't reporting, and chargers.
+2. **Watch the run.** A card *In progress* shows households served, trips, distance and the last GPS fix. A red time
+   means the GPS stopped reporting.
 
-[![In shift on Today: coverage so far, Needs you now, and a card for each run with its progress](img/sup-in-shift.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-in-shift.png)
+    [![A run in progress: households served, trips, distance and last GPS](img/s5-watch.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s5-watch.jpg)
 
-## Close day
+3. **Fix problems.** Red **i**: correct the value. The bell on the card: tap it for the run's alerts. **⋯**: move the
+   run to another vehicle or driver, or record households.
 
-Close day has one card per driver and vehicle. Once the vehicle's runs are closed:
+    [![A start reading refused with a red i: lower than the last reading](img/s6-fix.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s6-fix.jpg)
 
-1. **Type the closing odometer reading.**
-2. **Check the trip sheet's figures** and tick *I checked these figures; sign as supervisor*. **View sheet** opens the
-   full trip sheet.
-3. **Press Close out.** It saves the reading, signs the trip sheet and checks the driver out, in that order.
+## Close day, after the run comes back
 
-When no readings, trip sheets or check-outs are left, press **Close shift** at the bottom to check yourself out. Runs
-still open at the end of the day are closed by the operations manager.
+1. **Close the run.** Tap **Close run**, then **Complete**, or **Close as incomplete** with a reason. Still out? Tap
+   **Keep running**.
 
-[![Close day on Today: the run still open, then a card per driver with the trip sheet figures, the sign-as-supervisor tick and Close out](img/sup-close-day.png){ .wo-shot loading=lazy style="max-width:300px" }](img/sup-close-day.png)
+    [![Close run choices: Complete, Close as incomplete and Keep running](img/s7-close.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s7-close.jpg)
+
+2. **Enter the closing odometer.** On a card marked *To sign*, type the meter reading. Amber **i**: check the
+   distance, then tick **The reading is right**.
+
+    [![Closing odometer typed in, with an amber i and The reading is right](img/s8-closing.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s8-closing.jpg)
+
+3. **Sign and close out.** Check the **trip sheet** (**Review** opens it), keep both ticks, then tap **Sign and close
+   out**. The card moves to **Done**.
+
+    [![The trip sheet figures, both ticks and the Sign and close out button](img/s9-sign.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s9-sign.jpg)
+
+4. **Close your shift.** Check out anyone left under **Available staff**. When every run is closed out, tap **Close
+   shift** in the bar at the bottom.
+
+    [![Runs still open in the bottom bar, and Available staff](img/s10-shift.jpg){ .wo-shot loading=lazy style="max-width:460px" }](img/s10-shift.jpg)
+
+A run that won't go out is cancelled by your manager.
 
 **Also part of your job:** keep driver records up to date (**HR → Drivers**: licence and its expiry), record charging
 sessions, and open a maintenance work order when a vehicle breaks down.

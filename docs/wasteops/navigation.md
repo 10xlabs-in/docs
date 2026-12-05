@@ -20,6 +20,4 @@ choice on every device. Today is fully translated; other pages follow.
 
 **Stuck on a page? Press ? (Help).** It always matches the page you are on, and links to the full user guide.
 
-[![Help for the Today page: what the page is for and how to use it, step by step](img/help.png){ .wo-shot loading=lazy style="max-width:300px" }](img/help.png)
-
 You only see the pages and the data your role and project allow. Anything else shows *Not found*.
